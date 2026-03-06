@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_502b343599d38a49eb1cdb79cf850d17 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_502b343599d38a49eb1cdb79cf850d17" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_502b343599d38a49eb1cdb79cf850d17 = L.map(
+                "map_502b343599d38a49eb1cdb79cf850d17",
+                {
+                    center: [11.341, 77.7172],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0d5c42e9e3f3e9f4c65a55164f5f3d96 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0d5c42e9e3f3e9f4c65a55164f5f3d96.addTo(map_502b343599d38a49eb1cdb79cf850d17);
+        
+    
+            var marker_af6786d23870c766926712f503c68fd7 = L.marker(
+                [11.341, 77.7172],
+                {
+}
+            ).addTo(map_502b343599d38a49eb1cdb79cf850d17);
+        
+    
+            var icon_a1f3513ca4b7c9f15ac6b20ce1bac945 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dd69576b29d30e4cecfe6e1c60c39019 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_96b62c2b04160fc9443bb600e9f07c48 = $(`<div id="html_96b62c2b04160fc9443bb600e9f07c48" style="width: 100.0%; height: 100.0%;">Bus Stand Signal 🚦</div>`)[0];
+                popup_dd69576b29d30e4cecfe6e1c60c39019.setContent(html_96b62c2b04160fc9443bb600e9f07c48);
+            
+        
+
+        marker_af6786d23870c766926712f503c68fd7.bindPopup(popup_dd69576b29d30e4cecfe6e1c60c39019)
+        ;
+
+        
+    
+    
+                marker_af6786d23870c766926712f503c68fd7.setIcon(icon_a1f3513ca4b7c9f15ac6b20ce1bac945);
+            
+    
+            var marker_fac7d7ccc375be5e171f88ffa7bfa613 = L.marker(
+                [11.3385, 77.7155],
+                {
+}
+            ).addTo(map_502b343599d38a49eb1cdb79cf850d17);
+        
+    
+            var icon_096e9dc931965488e9e4a7a74e6c0a5d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a68ed2e8327826a17ce29ca07447f728 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_12027ddcc0e36c2ca6700ddad217be38 = $(`<div id="html_12027ddcc0e36c2ca6700ddad217be38" style="width: 100.0%; height: 100.0%;">Perundurai Road Signal 🚦</div>`)[0];
+                popup_a68ed2e8327826a17ce29ca07447f728.setContent(html_12027ddcc0e36c2ca6700ddad217be38);
+            
+        
+
+        marker_fac7d7ccc375be5e171f88ffa7bfa613.bindPopup(popup_a68ed2e8327826a17ce29ca07447f728)
+        ;
+
+        
+    
+    
+                marker_fac7d7ccc375be5e171f88ffa7bfa613.setIcon(icon_096e9dc931965488e9e4a7a74e6c0a5d);
+            
+    
+            var marker_727b4f6aa675e9cf869ef791676ae612 = L.marker(
+                [11.336, 77.721],
+                {
+}
+            ).addTo(map_502b343599d38a49eb1cdb79cf850d17);
+        
+    
+            var icon_2e5946516f29ae24835deef529625118 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_870adc2bae794c00bac848b282c52d3d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2b24c9d0bedc8b13a367f86e39a83da6 = $(`<div id="html_2b24c9d0bedc8b13a367f86e39a83da6" style="width: 100.0%; height: 100.0%;">Sampath Nagar Signal 🚦</div>`)[0];
+                popup_870adc2bae794c00bac848b282c52d3d.setContent(html_2b24c9d0bedc8b13a367f86e39a83da6);
+            
+        
+
+        marker_727b4f6aa675e9cf869ef791676ae612.bindPopup(popup_870adc2bae794c00bac848b282c52d3d)
+        ;
+
+        
+    
+    
+                marker_727b4f6aa675e9cf869ef791676ae612.setIcon(icon_2e5946516f29ae24835deef529625118);
+            
+    
+            var marker_c01dbc97955a869037ee6bcaf7adf20f = L.marker(
+                [11.3305, 77.727],
+                {
+}
+            ).addTo(map_502b343599d38a49eb1cdb79cf850d17);
+        
+    
+            var icon_a4d812b3ada1ff5e5feaa80cecfb8853 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cb557d3098815e1a24a2f96079d491bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_252ac0fa9bcb01cc0e1c8182f17eb24e = $(`<div id="html_252ac0fa9bcb01cc0e1c8182f17eb24e" style="width: 100.0%; height: 100.0%;">Solar Circle Signal 🚦</div>`)[0];
+                popup_cb557d3098815e1a24a2f96079d491bf.setContent(html_252ac0fa9bcb01cc0e1c8182f17eb24e);
+            
+        
+
+        marker_c01dbc97955a869037ee6bcaf7adf20f.bindPopup(popup_cb557d3098815e1a24a2f96079d491bf)
+        ;
+
+        
+    
+    
+                marker_c01dbc97955a869037ee6bcaf7adf20f.setIcon(icon_a4d812b3ada1ff5e5feaa80cecfb8853);
+            
+    
+            var poly_line_8d336253b107613d3be97a93742b343e = L.polyline(
+                [[11.341, 77.7172], [11.3385, 77.7155], [11.336, 77.721]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_502b343599d38a49eb1cdb79cf850d17);
+        
+    
+            poly_line_8d336253b107613d3be97a93742b343e.bindTooltip(
+                `<div>
+                     Ambulance Green Corridor
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_4733bcebacb249c2fcaf965538bfae0a = L.marker(
+                [11.341, 77.7172],
+                {
+}
+            ).addTo(map_502b343599d38a49eb1cdb79cf850d17);
+        
+    
+            var icon_c1d2c244da944d99427a9a4ece904efd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b55009600f1d11b134e61847ade225b7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_996f6969865fdfb43a586b90a9496f6b = $(`<div id="html_996f6969865fdfb43a586b90a9496f6b" style="width: 100.0%; height: 100.0%;">Ambulance 🚑</div>`)[0];
+                popup_b55009600f1d11b134e61847ade225b7.setContent(html_996f6969865fdfb43a586b90a9496f6b);
+            
+        
+
+        marker_4733bcebacb249c2fcaf965538bfae0a.bindPopup(popup_b55009600f1d11b134e61847ade225b7)
+        ;
+
+        
+    
+    
+                marker_4733bcebacb249c2fcaf965538bfae0a.setIcon(icon_c1d2c244da944d99427a9a4ece904efd);
+            
+</script>
+</html>
